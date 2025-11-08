@@ -1,0 +1,12 @@
+res://state_run.gd
+res://player.tscn
+res://player.gd
+res://world.tscn
+res://state_jump.gd
+res://state_idle.gd
+res://state_Apex.gd
+res://state_Fall.gd
+res://state_dash.gd
+res://state_dashstart.gd
+res://state_dashend.gd
+res://state_apex.gd
